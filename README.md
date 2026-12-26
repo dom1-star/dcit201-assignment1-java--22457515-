@@ -163,3 +163,51 @@ In this project, Trotro, Taxi, IntercityBus and VipBus inherit common properties
 Method overriding allows each vehicle type to calculate fares differently.
 
 This makes the program easier to maintain, reduces code repetition and demonstrates polymorphism in Java.
+
+
+# Student Notification Service
+
+# 1. Why Notification Cannot Be Instantiated
+
+When I tried creating an object using:
+
+```java
+Notification n = new Notification("0241234567", "Hello student");
+```
+
+The compiler produced an error 
+
+This happens because Notification is an abstract class. Abstract classes cannot be used to create objects directly.
+
+It contains abstract methods such as `getChannel()`, `isValidRecipient()` and `getCost()` that must be implemented by its subclasses.
+
+Instead, objects are created using classes such as SmsNotification, EmailNotification and PushNotification.
+
+# 2. Why Notification Is an Abstract Class
+
+Notification is an abstract class because SMS, email and push notifications share common properties and behaviour.
+
+These include:
+- Recipient
+- Message
+- Sending functionality
+- Recipient validation
+- Cost calculation
+
+The abstract class provides shared code while allowing each subclass to implement its own channel, validation and cost calculation.
+
+# 3. Why Schedulable Is an Interface
+
+Schedulable is an interface because it defines a behaviour that different classes can implement.
+
+SMS and email notifications can be scheduled, but push notifications cannot.
+
+Using an interface allows SMS and email classes to implement scheduling without forcing every notification type to support it.
+
+# 4. Conclusion
+
+This project demonstrates abstraction, inheritance, interfaces, method overriding and polymorphism in Java.
+
+The Notification class hides the common implementation details, while its subclasses provide their own implementations.
+
+The NotificationService depends on the general Notification class rather than individual notification types. This makes the program easier to maintain and extend.

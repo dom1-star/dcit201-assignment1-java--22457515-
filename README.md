@@ -102,7 +102,7 @@ All vehicles share common properties such as registration number, capacity and b
 
 Instead of writing the same code repeatedly, inheritance allows the subclasses to reuse the properties and methods of the Vehicle parent class.
 
-#2. Class Hierarchy
+2. Class Hierarchy
 
 The class hierarchy is shown below:
 

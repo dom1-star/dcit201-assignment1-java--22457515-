@@ -89,3 +89,77 @@ Encapsulation helps protect important data in a Java program.
 By using private fields and public methods, the MoMoWallet class controls how information is accessed and modified.
 
 This makes the wallet safer, more reliable and easier to maintain.
+
+
+# Transport Fare System – Java Inheritance
+
+
+This project demonstrates inheritance in Java using a transport fare system.
+
+The system contains different types of vehicles: Trotros, Taxis, Intercity Buses and VIP Buses.
+
+All vehicles share common properties such as registration number, capacity and base fare.
+
+Instead of writing the same code repeatedly, inheritance allows the subclasses to reuse the properties and methods of the Vehicle parent class.
+
+#2. Class Hierarchy
+
+The class hierarchy is shown below:
+
+
+                 Vehicle (Trotro, Taxi, Intercitybus(VipBus))
+                    
+  
+# Explanation
+
+ *Vehicle:* The parent class containing common vehicle properties and methods.
+ *Trotro:* Inherits from Vehicle and adds a route.
+ *Taxi:* Inherits from Vehicle and adds air-conditioning information.
+ *IntercityBus:* Inherits from Vehicle and adds a company name.
+ *VipBus:* Inherits from IntercityBus and adds Wi-Fi information.
+
+# 3. Why is getRegistrationNumber() final?
+
+The method getRegistrationNumber() is declared as final in the Vehicle class.
+
+This means subclasses cannot override or change its implementation.
+
+It ensures that every vehicle uses the same method to retrieve its registration number.
+
+# 4. Testing the final method
+
+I attempted to override getRegistrationNumber() inside the Taxi class:
+
+@Override
+public String getRegistrationNumber() {
+    return "Taxi Registration";
+}
+
+
+## Compiler Error
+
+error: getRegistrationNumber() in Taxi
+cannot override getRegistrationNumber() in Vehicle
+
+overridden method is final
+
+
+# 5. Explanation of the Error
+
+The error occurs because the getRegistrationNumber() method in the Vehicle class was declared using the final keyword.
+
+In Java, a final method cannot be overridden by a subclass.
+
+Therefore, Taxi cannot provide its own implementation of this method.
+
+This protects the original method and ensures that all subclasses use the same registration number retrieval method.
+
+# 6. Conclusion
+
+Inheritance allows classes to reuse code from a parent class.
+
+In this project, Trotro, Taxi, IntercityBus and VipBus inherit common properties and methods from Vehicle.
+
+Method overriding allows each vehicle type to calculate fares differently.
+
+This makes the program easier to maintain, reduces code repetition and demonstrates polymorphism in Java.

@@ -5,6 +5,13 @@ Dominic Kwabena Afum-Asifu
 22457515
 
 https://github.com/dom1-star/dcit201-assignment1-java--22457515-
+Run Q1 with WalletTest.java file
+
+Run Q2 with VehicleTest.java file
+
+Run Q3 with PayrollTest.java file
+
+Run Q4 with NotificationTest.java file
 
 I used Ai to correct errors and to ensure that all the requirements of the questions are met.
 

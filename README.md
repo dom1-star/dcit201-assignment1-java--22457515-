@@ -8,7 +8,7 @@ https://github.com/dom1-star/dcit201-assignment1-java--22457515-
 
 Run Q1 with WalletTest.java file
 
-#Output Q1
+# Output Q1
 
 ===== MOBILE MONEY WALLET TEST =====
 
@@ -53,7 +53,7 @@ Process finished with exit code 0
 
 Run Q2 with VehicleTest.java file
 
-#Output Q2
+# Output Q2
 
 ===== TRANSPORT FARE SYSTEM =====
 
@@ -73,7 +73,7 @@ Process finished with exit code 0
 
 Run Q3 with PayrollTest.java file
 
-#Output for Q3
+# Output for Q3
 
 ==== STAFF PAYROLL =====
 Staff ID: ST001, Name: John, Role: Salaried, Pay: GHS 5000.00
@@ -97,7 +97,7 @@ Process finished with exit code 0
 
 Run Q4 with NotificationTest.java file
 
-#Output for Q4
+# Output for Q4
 
 ===== SENDING NOTIFICATIONS =====
 Channel: SMS, Recipient: 0241234567, Message: Your examination timetable is ..., Cost: GHS 0.05

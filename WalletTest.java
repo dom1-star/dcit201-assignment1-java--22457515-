@@ -1,3 +1,6 @@
+//Dominic Kwabena Afum-Asifu
+//22457515
+//Q1
 
 public class WalletTest {
 
